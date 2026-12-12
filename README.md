@@ -36,9 +36,9 @@ New builds can use Poky and enable the same fragments directly instead of one
 of these distros, for example:
 
 ```sh
-bitbake-config-build enable-fragment freescale-layer/bsp/fslc
-bitbake-config-build enable-fragment freescale-layer/graphics/wayland
-bitbake-config-build enable-fragment freescale-layer/init/systemd
+bitbake-config-build enable-fragment meta-freescale/bsp/fslc
+bitbake-config-build enable-fragment meta-freescale/graphics/wayland
+bitbake-config-build enable-fragment meta-freescale/init/systemd
 ```
 
 That leaves out the vendor strings, the override and the tune listed above.
